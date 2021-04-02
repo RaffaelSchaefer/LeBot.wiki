@@ -16,3 +16,4 @@ LeBot is a small Discord game bot
 | /info | Shows all Bot |
 | /TruthOrDare (mode) | Starts a new round of Truth or Dare |
 | /MostLikelyTo | Starts a new round of Most likely to |
+| /Topic | Shows a topic |
