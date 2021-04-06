@@ -17,4 +17,7 @@ LeBot is a small Discord game bot
 | /TruthOrDare (mode) | Starts a new round of Truth or Dare |
 | /MostLikelyTo | Starts a new round of Most likely to |
 | /Topic | Shows a new topic |
-| /eb | Asks the Eight ball |
+| /eb (qeustion) | Asks the Eight ball |
+| /dice (sides) (amount) | Roll a amount of dices |
+| /migrate (serverid) (masterpassword)| Migrate a db |
+| /reset (masterpassword)| Reset all dbs on a server |
